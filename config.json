@@ -1,0 +1,12 @@
+{
+  "ownerNumber": "525574891522",
+  "botName": "SmartBot",
+  "welcomeMessage": "¡Hola! ⚡ Bienvenido al asistente virtual de *SmartBot*.\n\nPor favor, responde con el número de la opción que necesitas:\n\n*1.* 📦 *Información de Servicios*\n*2.* 💵 *Precios y Cotizaciones*\n*3.* 📞 *Hablar con un Asesor Humano*\n*4.* 🕒 *Horarios de Atención*",
+  "replies": {
+    "1": "📦 *Nuestros Servicios:*\nCreamos chatbots interactivos y automatizados para WhatsApp. Nuestros bots pueden contestar preguntas frecuentes, enviar catálogos, agendar citas y conectar directamente a los clientes con tu número telefónico cuando necesitan atención humana.\n\n_Escribe *3* para solicitar hablar con un asesor._",
+    "2": "💵 *Precios y Cotizaciones:*\nOfrecemos planes mensuales desde $49 USD. Para darte una propuesta exacta que se adapte al flujo de tu negocio, te enlazaremos con un asesor.\n\n_Escribe *3* para hablar con el equipo de ventas._",
+    "3": "📞 *Enlace a Asesor Humano:*\nHe recibido tu solicitud. Un asesor se comunicará contigo directamente a este chat muy pronto.\n\nSi prefieres marcar o enviar un mensaje directo, puedes hacer clic aquí: https://wa.me/525574891522\n\n¡Gracias por tu interés!",
+    "4": "🕒 *Horarios de Atención:*\nNuestros asesores humanos están disponibles de Lunes a Viernes de 9:00 AM a 6:00 PM.\n\nSin embargo, nuestro chatbot virtual está activo *las 24 horas del día, los 7 días de la semana* para ayudarte en lo que necesites."
+  },
+  "defaultReply": "⚠️ Opción no válida.\n\nPor favor, responde únicamente con el número de la opción (*1, 2, 3 o 4*) para poder ayudarte."
+}

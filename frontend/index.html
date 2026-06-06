@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte Inteligente | Chatbot Integrado</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glow elements -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-bolt"></i></span>
+                <span class="logo-text">Smart<span>Bot</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+            </ul>
+            <button class="btn btn-secondary contact-btn" onclick="openChat()">Pruébalo Ahora</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <div class="badge"><span class="badge-dot"></span> Innovación y Automatización</div>
+                <h1>Eleva tus ventas conectando tu <span>WhatsApp</span></h1>
+                <p>Nuestra plataforma automatiza la atención de tus clientes 24/7 y te enlaza directamente con ellos cuando más importa. Aumenta la conversión hasta en un 150%.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="openChat()">
+                        <i class="fa-solid fa-comments"></i> Iniciar Demo Interactiva
+                    </button>
+                    <a href="https://wa.me/525574891522" target="_blank" class="btn btn-outline" id="direct-wa-hero">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Directo
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Atención activa</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>&lt; 5s</h3>
+                        <p>Respuesta inmediata</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>+150%</h3>
+                        <p>En conversiones</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="phone-header">
+                            <div class="phone-avatar"><i class="fa-solid fa-robot"></i></div>
+                            <div class="phone-info">
+                                <h4>Asistente Virtual</h4>
+                                <span><span class="online-indicator"></span>En línea</span>
+                            </div>
+                        </div>
+                        <div class="phone-body">
+                            <div class="mock-msg bot">¡Hola! ⚡ Bienvenido a la demo. ¿Te gustaría saber cómo este bot puede responder por ti en tu WhatsApp?</div>
+                            <div class="mock-msg user">¡Hola! Sí, por favor. ¿Cómo me enlaza con mi número?</div>
+                            <div class="mock-msg bot">Cuando un cliente solicita atención personalizada, el bot le genera un botón especial de redirección. Al presionarlo, ¡se abre un chat contigo en un clic! 📲</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="beneficios" class="benefits">
+            <h2 class="section-title">¿Por qué usar nuestro Chatbot?</h2>
+            <div class="grid-benefits">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Respuesta Instantánea</h3>
+                    <p>No hagas esperar a tus clientes. El chatbot responde en segundos eliminando el abandono por falta de respuesta.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-link"></i></div>
+                    <h3>Enlace Directo</h3>
+                    <p>Cuando la duda requiere atención humana, el bot recopila los datos esenciales y los enlaza a tu WhatsApp personal con un solo clic.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Incrementa Conversiones</h3>
+                    <p>Filtra leads fríos y lleva clientes calificados listos para comprar directamente a tu número celular.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SmartBot. Todos los derechos reservados. Configurado para el número +52 55 7489 1522.</p>
+    </footer>
+
+    <!-- Chat Widget Toggle Launcher Button -->
+    <button class="chat-launcher" id="chat-launcher" onclick="toggleChat()" aria-label="Abrir chat">
+        <i class="fa-solid fa-comments"></i>
+        <span class="notification-badge">1</span>
+    </button>
+
+    <!-- Chat Widget Container -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                    <span class="chat-status-dot"></span>
+                </div>
+                <div>
+                    <h4>SmartBot</h4>
+                    <p>Asistente Automático</p>
+                </div>
+            </div>
+            <button class="chat-close" onclick="toggleChat()" aria-label="Cerrar chat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will be populated by JavaScript -->
+            <div class="message message-bot">
+                <div class="message-bubble">
+                    ¡Hola! Soy el asistente inteligente. 😊 ¿Con quién tengo el gusto de hablar? Por favor escribe tu nombre.
+                </div>
+                <div class="message-time">Justo ahora</div>
+            </div>
+        </div>
+
+        <div class="chat-input-area" id="chat-input-area">
+            <form id="chat-form" onsubmit="handleUserSubmit(event)">
+                <input type="text" id="chat-input" placeholder="Escribe tu nombre aquí..." required autocomplete="off">
+                <button type="submit" class="chat-send-btn" aria-label="Enviar mensaje">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
